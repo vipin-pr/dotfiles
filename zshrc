@@ -50,6 +50,9 @@ for m in visual viopp; do
     done
 done
 
+# Reverse history search
+bindkey '^R' history-incremental-search-backward
+
 autoload -U select-bracketed
 zle -N select-bracketed
 for m in visual viopp; do
