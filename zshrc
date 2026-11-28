@@ -82,6 +82,10 @@ alias kubectl='kubecolor'
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=8'
 source ~/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh
 
+field() {
+    awk -F "${2:- }" -v n="${1:-1}" '{print $n}'
+}
+
 # Load Github Key
 SSH_ENV="$HOME/.ssh/agent-environment"
 SSH_PRIVATE_KEY="$HOME/.ssh/vpr-github-key"
