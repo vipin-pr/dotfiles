@@ -11,3 +11,8 @@ padding = { x = 8, y = 8 }
 key = "Back"
 mods = "Control"
 chars = "\u0017"
+
+[[keyboard.bindings]]
+key = "Space"
+mods = "Control"
+chars = "\u001b[32;5u"
